@@ -1,0 +1,77 @@
+.heritage{
+    margin-top:0px;
+    padding-bottom:5px;
+    display:flex;
+    flex-direction: column;
+}
+.heritagetxt{
+    font-size:40px;
+    font-weight:bold;
+    padding-left:15px;
+    padding-top:30px;
+    padding-bottom:30px;
+    margin:0;
+    color:rgb(248, 218, 179);
+    font-family:Cinzel,Arial;
+    background-color:rgba(0, 0, 0, 0.1);
+    transition:background-color 1s;
+}
+.heritagetxt:hover{
+    background-color:rgba(0,0,0,0.2);
+}
+.heritagebox{
+    display:flex;
+    justify-content:space-between;
+    padding-top:30px;
+    padding-left:20px;
+    padding-right:12px;
+}
+.h{
+    display:flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items:center;
+}
+.htxt{
+    color:antiquewhite;
+    padding-left:15px;
+    padding-right:15px;
+    transition:background-color 0.5s,text-decoration 0.5s,box-shadow 0.5s;
+}
+.htxt a{
+    color:antiquewhite;
+    text-decoration:none;
+}
+.himg img{
+    width:300px;
+    height:300px;
+    object-fit:cover;
+    box-shadow:-8px 8px 1px rgb(0,0,0);
+    margin:5px;
+    border:1px antiquewhite solid;
+}
+.himg img:hover{
+    opacity:0.8;
+}
+.himg img:active{
+    box-shadow:none;
+    margin-top:8px;
+    margin-right:8px;
+}
+.htxt:hover{
+    text-decoration:underline;
+    background-color: rgba(0, 0, 0, 0.114);
+    box-shadow:-2px 2px 1px rgb(0,0,0,0.3);
+}
+.H1{
+    object-position:bottom;
+}
+.H2{
+    object-position:top;
+}
+.H3{
+    object-position:top;
+}
+.H4{
+    object-position:top;
+}
